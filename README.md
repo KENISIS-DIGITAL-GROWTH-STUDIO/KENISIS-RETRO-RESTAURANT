@@ -1,4 +1,4 @@
-# KENISIS Portfolio Demo 01 — Ember & Oak
+# KENISIS Portfolio Demo 01 — KENISIS RETRO
 
 A responsive restaurant website concept built with plain HTML, CSS and JavaScript.
 
